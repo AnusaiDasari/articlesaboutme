@@ -1,4 +1,4 @@
-# ArticlesAboutMe.org 2.0
+# ArticlesAboutMe.org 
 
 Email alerts when a new scientific article reports results from a clinical trial.
 A rebuild of articlesaboutme.org (Department of Biomedical Informatics, Columbia University).
@@ -17,17 +17,6 @@ A rebuild of articlesaboutme.org (Department of Biomedical Informatics, Columbia
   header that Gmail and Yahoo show as their own button. "My alerts" emails a 24-hour link
   to see and stop every alert for an address.
 
-### Fixed from the old site
-
-| Old site | Now |
-|---|---|
-| `/unsubscribe` returned a server error | Works, and every email has its own stop link |
-| No unsubscribe link in emails | Link in every email + one-click unsubscribe header |
-| Anyone could sign up any address | Email confirmation first; hidden-field bot trap; rate limits |
-| "My Subscriptions" not built | Built |
-| Trial ID only | Search by condition or name; trial title shown before confirming |
-| Retired Google Analytics tag | No tracking |
-| One email setup | Sends through any provider; emails display right in every mail app |
 
 ## Run it on your laptop
 
