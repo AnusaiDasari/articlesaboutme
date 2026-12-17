@@ -1,0 +1,7 @@
+node_modules/
+data/
+outbox/
+.env
+.DS_Store
+logs/
+*.log

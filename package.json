@@ -1,0 +1,25 @@
+{
+  "name": "articlesaboutme",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Email alerts when a new scientific article reports results from a clinical trial.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "check-articles": "node --env-file-if-exists=.env scripts/check-articles.js",
+    "import-subscribers": "node --env-file-if-exists=.env scripts/import-subscribers.js",
+    "test": "node --test test/*.test.js",
+    "send-test-email": "node --env-file-if-exists=.env scripts/send-test-email.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "nodemailer": "^10.6.7"
+  }
+}
